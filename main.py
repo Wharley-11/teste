@@ -29,7 +29,8 @@ class Aluno:
                         self.nome.append(nometemp)
                         cont = len(self.nome)+1
 
-                cond = False
+                cond = 
+                ã~çdasdlçadamdakmsdlkamdlkamdlkamsdlkamsldmalksdmalFalse
             cond = True
             cont = 0
             while cond == True:
